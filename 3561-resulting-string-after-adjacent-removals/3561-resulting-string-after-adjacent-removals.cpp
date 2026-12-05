@@ -1,7 +1,7 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
+        string st; //push only remaining char
 
         for (char c : s) {
             
