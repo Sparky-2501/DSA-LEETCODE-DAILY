@@ -1,0 +1,25 @@
+
+class Solution {
+public:
+    int secondHighest(string s) {
+        int first = -1;
+        int second = -1;
+
+        for (char ch : s) {
+            if (isdigit(ch)) {
+                int num = ch - '0';  //1 2 3 2 1 
+
+                if (num > first) {  
+                    second = first;
+                    first = num;
+                    //-1,-1  1,-1  2,1  3,2 
+                }
+                else if (num < first && num > second) {
+                    second = num;
+                }
+            }
+        }
+
+        return second;
+    }
+};
